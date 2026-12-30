@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extension type="file" method="upgrade">
+	<name>RF Wasserlayout</name>
+	<element>rf_wasserlayout</element>
+	<author>Ralf Fleischer</author>
+	<authorUrl>https://ralf-fleischer.de</authorUrl>
+	<creationDate>2026-12-30</creationDate>
+	<copyright>(C) 2026 Ralf Fleischer</copyright>
+	<license>GNU General Public License version 2 or later</license>
+	<version>1.0.2</version>
+	<description>Animierter Wasser-Kopfbereich und dunkle Farben für das Template Cassiopeia.</description>
+	<fileset>
+		<files folder="css" target="media/templates/site/cassiopeia/css">
+			<file>user.css</file>
+		</files>
+		<files folder="js" target="media/templates/site/cassiopeia/js">
+			<file>user.js</file>
+		</files>
+	</fileset>
+	<updateservers>
+		<server type="extension" priority="1" name="RF Wasserlayout (GitHub)">https://raw.githubusercontent.com/wrfleischer/rf-wasserlayout/main/updates.xml</server>
+	</updateservers>
+</extension>

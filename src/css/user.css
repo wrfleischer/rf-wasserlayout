@@ -1,0 +1,84 @@
+/* RF Wasserlayout für Cassiopeia. Bleibt bei Joomla-Updates erhalten. Animation: js/user.js */
+:root {
+  --body-bg: #06121c;
+  --body-color: #dbe6ec;
+  --link-color: #e8d9b5;
+  --link-hover-color: #fff;
+  --cassiopeia-color-primary: #06121c;
+  --cassiopeia-color-link: #e8d9b5;
+  --cassiopeia-color-hover: #fff;
+  --rf-line: #1d3443;
+  --rf-panel: #0b1c28;
+  --rf-sand: #e8d9b5;
+}
+body.site { background: var(--body-bg); color: var(--body-color); font-size: 1.0625rem; line-height: 1.65; }
+body.site h1, body.site h2, body.site h3 { color: #eef3f6; font-weight: 700; letter-spacing: -.02em; }
+body.site main h2 { margin-top: 2.5rem; font-size: clamp(1.5rem, 2.5vw, 2rem); }
+body.site main a:not(.btn) { color: var(--rf-sand); }
+body.site main a:not(.btn):hover { color: #fff; }
+
+/* Kopfbereich */
+.container-header {
+  position: relative;
+  isolation: isolate;
+  align-content: start;
+  min-height: 340px;
+  background: linear-gradient(160deg, #0b3443, #06121c 75%);
+  box-shadow: none;
+}
+.rf-start .container-header { min-height: min(72vh, 640px); }
+.rf-water { position: absolute; inset: 0; z-index: -1; width: 100%; height: 100%; }
+.container-header .navbar-brand { padding: 1rem .5rem; }
+.container-header .brand-logo { font-size: 1.35rem; font-weight: 700; letter-spacing: .01em; }
+.container-header .container-nav { padding-block: 0 .5rem; }
+.container-header .rf-title { align-self: end; margin-block: 3rem 2.5rem; }
+.container-header .rf-title h1 {
+  max-width: 18ch;
+  margin: 0;
+  padding-inline: .5rem;
+  color: #eef3f6;
+  font-size: clamp(2.25rem, 5vw, 3.5rem);
+  line-height: 1.05;
+  overflow-wrap: break-word;
+  text-shadow: 0 2px 18px rgb(6 18 28 / 55%);
+}
+.rf-start .container-header .rf-title h1 { font-size: clamp(2.5rem, 6.5vw, 5rem); }
+
+/* Menü */
+.container-header .metismenu > li > a, .container-header .metismenu > li > button { color: #eef3f6; }
+.container-header .mod-menu .mm-collapse, .container-header .metismenu.mod-menu .mm-collapse { border: 1px solid var(--rf-line); background: var(--rf-panel); color: #eef3f6; }
+.container-header .metismenu.mod-menu .mm-collapse a { color: #eef3f6; }
+.container-header .metismenu.mod-menu .mm-collapse a:hover { color: var(--rf-sand); }
+.container-header .navbar-toggler { border-color: rgb(238 243 246 / 40%); color: #eef3f6; }
+
+/* Inhalt */
+.site-grid { padding-block: 1.5rem 3rem; }
+.container-component nav[aria-label], .mod-breadcrumbs__wrapper .breadcrumb, .breadcrumb { background: transparent !important; }
+.mod-breadcrumbs { padding-inline: 0 !important; }
+.card, .card-header, .card-body { border-color: var(--rf-line); background: var(--rf-panel); color: var(--body-color); }
+.blog-items .blog-item { padding: 1.75rem; border: 1px solid var(--rf-line); border-radius: 1rem; background: var(--rf-panel); }
+.blog-items .blog-item h2 { margin-top: 0; }
+.article-info, .article-info dt, .article-info dd, .article-info span, .article-info time { color: #a9bcc8; }
+.table { --table-bg: transparent; --table-color: var(--body-color); --table-border-color: var(--rf-line); --bs-table-bg: transparent; --bs-table-color: var(--body-color); border-color: var(--rf-line); color: var(--body-color); }
+.table > :not(caption) > * > * { background: transparent; color: inherit; }
+.table th { width: 14rem; color: #eef3f6; }
+.form-control, .form-select { border-color: #42606f; background: #0f2633; color: #eef3f6; }
+.form-control::placeholder { color: #a9bcc8; opacity: 1; }
+.input-group-text, .input-group .btn-secondary { border-color: #42606f; background: #1d3443; color: #eef3f6; }
+.breadcrumb-item.active, .breadcrumb-item + .breadcrumb-item::before { color: #a9bcc8; }
+.form-control:focus { border-color: var(--rf-sand); background: #0f2633; color: #fff; }
+.site .btn-primary, .site .readmore .btn { border: 0; border-radius: 999px; background: var(--rf-sand); color: #06121c; font-weight: 600; }
+.site .btn-primary:hover, .site .readmore .btn:hover { background: #fff; color: #06121c; }
+.site .readmore .btn { padding: .6rem 1.4rem; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--rf-sand); outline-offset: 3px; }
+
+/* Fuß */
+.container-footer { margin-top: 0; border-top: 1px solid var(--rf-line); background: #06121c; }
+.container-footer .mod-menu { flex-direction: row; gap: 1.5rem; }
+.container-footer a { color: var(--rf-sand); }
+
+@media (max-width: 767.98px) {
+  .container-header { min-height: 280px; }
+  .rf-start .container-header { min-height: 62vh; }
+  .table th { width: 9rem; }
+}

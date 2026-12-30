@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<updates>
+	<update>
+		<name>RF Wasserlayout</name>
+		<description>Animierter Wasser-Kopfbereich für Cassiopeia.</description>
+		<element>rf_wasserlayout</element>
+		<type>file</type>
+		<client>site</client>
+		<version>1.0.2</version>
+		<infourl title="Änderungen">https://github.com/wrfleischer/rf-wasserlayout/blob/main/CHANGELOG.md</infourl>
+		<downloads>
+			<downloadurl type="full" format="zip">https://raw.githubusercontent.com/wrfleischer/rf-wasserlayout/main/releases/rf_wasserlayout_1.0.2.zip</downloadurl>
+		</downloads>
+		<sha256>1f75b203c768a4dacdcc4bfe8a261d3d90cf634717a3bc2e3c22cf8303c35eb4</sha256>
+		<tags><tag>stable</tag></tags>
+		<maintainer>Ralf Fleischer</maintainer>
+		<maintainerurl>https://github.com/wrfleischer/rf-wasserlayout</maintainerurl>
+		<targetplatform name="joomla" version="6\..*"/>
+	</update>
+</updates>
