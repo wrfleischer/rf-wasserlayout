@@ -2,6 +2,8 @@
 
 Animierter Wasser-Kopfbereich und dunkle Farben für das Joomla-Template **Cassiopeia**. Das Wasser reagiert auf die Maus.
 
+**Funktioniert nur mit Cassiopeia**, dem Standard-Template von Joomla. Kopien und Kind-Templates davon sind nicht getestet, bei anderen Templates hat das Layout keine Wirkung.
+
 Version 1.0.2 · Joomla 6 · [Beispiel ansehen](https://joomla6.werbeagentur-usedom.de/)
 
 - WebGL ohne fremde Bibliotheken, es wird nichts von anderen Servern geladen
